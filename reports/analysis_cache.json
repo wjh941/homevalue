@@ -3093,19 +3093,6 @@
   },
   {
    "district": "丰台",
-   "community": "赵公口小区",
-   "bizcircle": "木樨园",
-   "area_sqm": 44.34,
-   "unit_price": 57511.0,
-   "rooms": 1,
-   "halls": 1,
-   "build_year": null,
-   "floor_pos": "中楼层",
-   "renovation": "精装",
-   "total_floors": 6
-  },
-  {
-   "district": "丰台",
    "community": "珠江峰景",
    "bizcircle": "岳各庄",
    "area_sqm": 102.59,
@@ -3116,6 +3103,19 @@
    "floor_pos": "未知",
    "renovation": "精装",
    "total_floors": 21
+  },
+  {
+   "district": "丰台",
+   "community": "赵公口小区",
+   "bizcircle": "木樨园",
+   "area_sqm": 44.34,
+   "unit_price": 57511.0,
+   "rooms": 1,
+   "halls": 1,
+   "build_year": null,
+   "floor_pos": "中楼层",
+   "renovation": "精装",
+   "total_floors": 6
   },
   {
    "district": "丰台",
@@ -3184,19 +3184,6 @@
   },
   {
    "district": "其他",
-   "community": "龙翔路小区",
-   "bizcircle": "牡丹园",
-   "area_sqm": 62.5,
-   "unit_price": 74880.0,
-   "rooms": 3,
-   "halls": 1,
-   "build_year": 1990.0,
-   "floor_pos": "低楼层",
-   "renovation": "毛坯",
-   "total_floors": 18
-  },
-  {
-   "district": "其他",
    "community": "丽水嘉园",
    "bizcircle": "朝阳公园",
    "area_sqm": 88.13,
@@ -3209,17 +3196,43 @@
    "total_floors": 23
   },
   {
+   "district": "其他",
+   "community": "龙翔路小区",
+   "bizcircle": "牡丹园",
+   "area_sqm": 62.5,
+   "unit_price": 74880.0,
+   "rooms": 3,
+   "halls": 1,
+   "build_year": 1990.0,
+   "floor_pos": "低楼层",
+   "renovation": "毛坯",
+   "total_floors": 18
+  },
+  {
    "district": "大兴",
-   "community": "西红门路8号院",
+   "community": "宏盛家园文物局",
    "bizcircle": "西红门",
-   "area_sqm": 43.02,
+   "area_sqm": 65.29,
    "unit_price": 39517.0,
    "rooms": 1,
    "halls": 1,
-   "build_year": null,
-   "floor_pos": "未知",
-   "renovation": "简装",
-   "total_floors": 5
+   "build_year": 1999.0,
+   "floor_pos": "中楼层",
+   "renovation": "毛坯",
+   "total_floors": 6
+  },
+  {
+   "district": "大兴",
+   "community": "宏盛家园文物局",
+   "bizcircle": "西红门",
+   "area_sqm": 65.29,
+   "unit_price": 39517.0,
+   "rooms": 1,
+   "halls": 1,
+   "build_year": 1999.0,
+   "floor_pos": "低楼层",
+   "renovation": "精装",
+   "total_floors": 6
   },
   {
    "district": "大兴",
@@ -3236,29 +3249,16 @@
   },
   {
    "district": "大兴",
-   "community": "宏盛家园文物局",
+   "community": "西红门路8号院",
    "bizcircle": "西红门",
-   "area_sqm": 65.29,
+   "area_sqm": 43.02,
    "unit_price": 39517.0,
    "rooms": 1,
    "halls": 1,
-   "build_year": 1999.0,
-   "floor_pos": "中楼层",
-   "renovation": "毛坯",
-   "total_floors": 6
-  },
-  {
-   "district": "大兴",
-   "community": "宏盛家园文物局",
-   "bizcircle": "西红门",
-   "area_sqm": 65.29,
-   "unit_price": 39517.0,
-   "rooms": 1,
-   "halls": 1,
-   "build_year": 1999.0,
-   "floor_pos": "低楼层",
-   "renovation": "精装",
-   "total_floors": 6
+   "build_year": null,
+   "floor_pos": "未知",
+   "renovation": "简装",
+   "total_floors": 5
   },
   {
    "district": "大兴",
@@ -3290,26 +3290,26 @@
    "district": "昌平",
    "community": "天通苑北一区",
    "bizcircle": "天通苑",
-   "area_sqm": 87.76,
+   "area_sqm": 102.31,
    "unit_price": 43984.0,
    "rooms": 2,
    "halls": 1,
    "build_year": 2004.0,
-   "floor_pos": "高楼层",
-   "renovation": "精装",
-   "total_floors": 23
+   "floor_pos": "低楼层",
+   "renovation": "简装",
+   "total_floors": 13
   },
   {
    "district": "昌平",
-   "community": "佳运园一期",
-   "bizcircle": "立水桥",
-   "area_sqm": 63.66,
+   "community": "天鑫家园",
+   "bizcircle": "霍营",
+   "area_sqm": 97.31,
    "unit_price": 43984.0,
-   "rooms": 1,
-   "halls": 1,
-   "build_year": null,
-   "floor_pos": "中楼层",
-   "renovation": "精装",
+   "rooms": 3,
+   "halls": 2,
+   "build_year": 2002.0,
+   "floor_pos": "高楼层",
+   "renovation": "简装",
    "total_floors": 6
   },
   {
@@ -3329,14 +3329,14 @@
    "district": "昌平",
    "community": "天通苑北一区",
    "bizcircle": "天通苑",
-   "area_sqm": 102.31,
+   "area_sqm": 87.76,
    "unit_price": 43984.0,
    "rooms": 2,
    "halls": 1,
    "build_year": 2004.0,
-   "floor_pos": "低楼层",
-   "renovation": "简装",
-   "total_floors": 13
+   "floor_pos": "高楼层",
+   "renovation": "精装",
+   "total_floors": 23
   },
   {
    "district": "朝阳",
@@ -3350,32 +3350,6 @@
    "floor_pos": "低楼层",
    "renovation": "精装",
    "total_floors": 10
-  },
-  {
-   "district": "朝阳",
-   "community": "晨曦园",
-   "bizcircle": "四惠",
-   "area_sqm": 52.18,
-   "unit_price": 66693.0,
-   "rooms": 2,
-   "halls": 1,
-   "build_year": 2000.0,
-   "floor_pos": "中楼层",
-   "renovation": "精装",
-   "total_floors": 24
-  },
-  {
-   "district": "朝阳",
-   "community": "延静西里",
-   "bizcircle": "红庙",
-   "area_sqm": 56.38,
-   "unit_price": 66691.0,
-   "rooms": 1,
-   "halls": 1,
-   "build_year": 1988.0,
-   "floor_pos": "高楼层",
-   "renovation": "精装",
-   "total_floors": 17
   },
   {
    "district": "朝阳",
@@ -3402,6 +3376,32 @@
    "floor_pos": "高楼层",
    "renovation": "精装",
    "total_floors": 17
+  },
+  {
+   "district": "朝阳",
+   "community": "延静西里",
+   "bizcircle": "红庙",
+   "area_sqm": 56.38,
+   "unit_price": 66691.0,
+   "rooms": 1,
+   "halls": 1,
+   "build_year": 1988.0,
+   "floor_pos": "高楼层",
+   "renovation": "精装",
+   "total_floors": 17
+  },
+  {
+   "district": "朝阳",
+   "community": "晨曦园",
+   "bizcircle": "四惠",
+   "area_sqm": 52.18,
+   "unit_price": 66693.0,
+   "rooms": 2,
+   "halls": 1,
+   "build_year": 2000.0,
+   "floor_pos": "中楼层",
+   "renovation": "精装",
+   "total_floors": 24
   },
   {
    "district": "海淀",
@@ -3444,16 +3444,16 @@
   },
   {
    "district": "海淀",
-   "community": "梅园",
-   "bizcircle": "马连洼",
-   "area_sqm": 59.88,
+   "community": "中湾国际",
+   "bizcircle": "苏州桥",
+   "area_sqm": 62.09,
    "unit_price": 95024.0,
-   "rooms": 2,
+   "rooms": 1,
    "halls": 1,
-   "build_year": 1997.0,
-   "floor_pos": "顶层",
-   "renovation": "精装",
-   "total_floors": 6
+   "build_year": 2009.0,
+   "floor_pos": "高楼层",
+   "renovation": "其他",
+   "total_floors": 19
   },
   {
    "district": "海淀",
@@ -3491,7 +3491,7 @@
    "halls": 1,
    "build_year": 1987.0,
    "floor_pos": "中楼层",
-   "renovation": "简装",
+   "renovation": "毛坯",
    "total_floors": 5
   },
   {
@@ -3504,7 +3504,7 @@
    "halls": 1,
    "build_year": 1987.0,
    "floor_pos": "中楼层",
-   "renovation": "毛坯",
+   "renovation": "简装",
    "total_floors": 5
   },
   {
@@ -3535,14 +3535,14 @@
   },
   {
    "district": "通州",
-   "community": "金隅七零九零",
+   "community": "DBC加州小镇C区",
    "bizcircle": "临河里",
-   "area_sqm": 88.67,
-   "unit_price": 40488.0,
+   "area_sqm": 90.15,
+   "unit_price": 40489.0,
    "rooms": 2,
    "halls": 1,
-   "build_year": 2009.0,
-   "floor_pos": "未知",
+   "build_year": 2011.0,
+   "floor_pos": "底层",
    "renovation": "精装",
    "total_floors": 15
   },
@@ -3561,19 +3561,6 @@
   },
   {
    "district": "通州",
-   "community": "DBC加州小镇C区",
-   "bizcircle": "临河里",
-   "area_sqm": 90.15,
-   "unit_price": 40489.0,
-   "rooms": 2,
-   "halls": 1,
-   "build_year": 2011.0,
-   "floor_pos": "底层",
-   "renovation": "精装",
-   "total_floors": 15
-  },
-  {
-   "district": "通州",
    "community": "新城阳光",
    "bizcircle": "梨园",
    "area_sqm": 53.35,
@@ -3584,6 +3571,19 @@
    "floor_pos": "高楼层",
    "renovation": "简装",
    "total_floors": 14
+  },
+  {
+   "district": "通州",
+   "community": "金隅七零九零",
+   "bizcircle": "临河里",
+   "area_sqm": 88.67,
+   "unit_price": 40488.0,
+   "rooms": 2,
+   "halls": 1,
+   "build_year": 2009.0,
+   "floor_pos": "未知",
+   "renovation": "精装",
+   "total_floors": 15
   },
   {
    "district": "通州",
@@ -3701,7 +3701,7 @@
   }
  ],
  "_meta": {
-  "generated_at": "2026-10-03T08:56:38+00:00",
+  "generated_at": "2026-11-03T10:30:45+00:00",
   "first_snapshot": "2022-09-23",
   "last_snapshot": "2024-07-24",
   "n_snapshots": 34
