@@ -299,6 +299,6 @@
   "n_train": 229172,
   "n_test": 57361,
   "age_ref_year": 2024,
-  "trained_at": "2026-11-03T10:30:13.586618+00:00",
-  "train_seconds": 33.3
+  "trained_at": "2026-12-04T03:56:53.726444+00:00",
+  "train_seconds": 36.1
 }
